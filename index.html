@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Carros Rústicos</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; background-color: #f4f4f4; }
+
+        nav {
+            background-color: #333; 
+            display: flex;
+            padding: 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            padding: 15px 25px;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #26ff26;
+            color: black;
+        }
+
+        .linea-separadora {
+            border: 0;
+            height: 3px;
+            background-color: #f90202;
+            margin: 0;
+            width: 100%;
+        }
+
+        .bienvenida {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .seccion-tarjeta {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 0;
+        }
+
+        .tarjeta {
+            background-color: #A4C3E0;
+            border-radius: 10px;
+            padding: 30px;
+            max-width: 400px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            border-bottom: 5px solid #f90202;
+            margin-bottom: 30px;
+        }
+
+        .btn-pildora {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #f90202;
+            color: white;
+            padding: 12px 35px;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="vehiculos.html">Vehículos</a>
+        <a href="quienessomos.html">Quiénes Somos</a>
+        <a href="contactanos.html">Contáctanos</a>
+    </nav>
+
+    <section class="bienvenida">
+        <h1>Autos Rústicos</h1>
+        <p>Los mejores autos rústicos ahora mismo</p>
+    </section>
+
+    <div class="linea-separadora"></div>
+
+    <main>
+        <section class="seccion-tarjeta">
+            <article class="tarjeta">
+                <h2>Quiénes somos</h2>
+                <p>Para saber más información acerca de nosotros, haz clic abajo.</p>
+                <a href="#" class="btn-pildora">ver más</a>
+            </article>
+            <div class="linea-separadora"></div>
+        </section>
+
+        <section class="seccion-tarjeta">
+            <article class="tarjeta">
+                <h2>Contactanos</h2>
+                <p>Para hablar con nosotros por medio de redes sociales, haz click en el boton de abajo.</p>
+                <a href="#" class="btn-pildora">ver más</a>
+            </article>
+            <div class="linea-separadora"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Autos Rústicos. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

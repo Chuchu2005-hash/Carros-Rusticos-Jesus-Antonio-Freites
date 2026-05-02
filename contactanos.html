@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contáctanos - Autos Rústicos</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; background-color: #f4f4f4; color: #333; }
+
+        nav {
+            background-color: #333; 
+            display: flex;
+            padding: 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            padding: 15px 25px;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #26ff26;
+            color: black;
+        }
+
+        .linea-separadora {
+            border: 0;
+            height: 3px;
+            background-color: #f90202;
+            margin: 0;
+            width: 100%;
+        }
+
+        .contenedor-contacto {
+            max-width: 600px;
+            margin: 50px auto;
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            border-bottom: 5px solid #f90202; 
+        }
+
+        h1 { margin-bottom: 10px; }
+        .subtitulo { color: #666; margin-bottom: 40px; }
+
+        
+        .redes-lista {
+            list-style: none;
+            padding: 0;
+        }
+
+        .red-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #f9f9f9;
+            margin-bottom: 15px;
+            padding: 15px 25px;
+            border-radius: 8px;
+            border-left: 5px solid #A4C3E0; 
+            transition: transform 0.2s;
+        }
+
+        .red-item:hover {
+            transform: translateX(10px);
+            background-color: #f0f7ff;
+        }
+
+        .red-nombre {
+            font-weight: bold;
+            color: #333;
+            font-size: 1.1em;
+        }
+
+        .red-usuario {
+            color: #f90202;
+            font-family: monospace;
+            font-size: 1.2em;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        .red-logo {
+		    width: 40px;
+		    height: 40px;
+		    background-color: #ddd;
+		    border-radius: 50%;
+		    display: flex;
+		    align-items: center;
+		    justify-content: center;
+		    margin-right: 15px;
+		    overflow: hidden;
+		}
+
+		.red-logo img {
+		    width: 100%;
+		    height: 100%;
+		    object-fit: cover;
+		}
+
+		.red-info {
+		    display: flex;
+		    align-items: center;
+		    flex-grow: 1;
+		}
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="vehiculos.html">Vehículos</a>
+        <a href="quienessomos.html">Quiénes Somos</a>
+        <a href="contactanos.html">Contáctanos</a>
+    </nav>
+
+    <div class="linea-separadora"></div>
+
+    <main>
+    <section class="contenedor-contacto">
+        <h1>¡Conéctate con nosotros!</h1>
+        <p class="subtitulo">Sigue nuestras redes oficiales para ver los nuevos ingresos de este 2026.</p>
+
+        <ul class="redes-lista">
+            
+            <li class="red-item">
+                <div class="red-info">
+                    <div class="red-logo">
+                        
+                        <img src="imagenes/Instagram.jpg" alt="Instagram">
+                    </div>
+                    <span class="red-nombre">Instagram</span>
+                </div>
+                <span class="red-usuario">@Rusticos_Vzla26</span>
+            </li>
+
+            <!-- FACEBOOK -->
+            <li class="red-item">
+                <div class="red-info">
+                    <div class="red-logo">
+                        <img src="imagenes/Facebook.jpeg" alt="Facebook">
+                    </div>
+                    <span class="red-nombre">Facebook</span>
+                </div>
+                <span class="red-usuario">Autos Rústicos Oficial</span>
+            </li>
+
+            
+            <li class="red-item">
+                <div class="red-info">
+                    <div class="red-logo">
+                        <img src="imagenes/TikTok.jpeg" alt="TikTok">
+                    </div>
+                    <span class="red-nombre">TikTok</span>
+                </div>
+                <span class="red-usuario">@RusticosExtremos</span>
+            </li>
+
+            
+            <li class="red-item">
+                <div class="red-info">
+                    <div class="red-logo">
+                        <img src="imagenes/WhatsApp.jpg" alt="WhatsApp">
+                    </div>
+                    <span class="red-nombre">WhatsApp</span>
+                </div>
+                <span class="red-usuario">+58 412-1234567</span>
+            </li>
+        </ul>
+    </section>
+</main>
+
+    <footer>
+        <p>&copy; 2026 Autos Rústicos. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

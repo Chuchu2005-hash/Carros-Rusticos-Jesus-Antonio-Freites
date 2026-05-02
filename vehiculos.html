@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vehículos - Autos Rústicos</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; background-color: #f4f4f4; }
+
+
+        nav {
+            background-color: #333; 
+            display: flex;
+            padding: 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            padding: 15px 25px;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #26ff26;
+            color: black;
+        }
+
+        .titulo-pagina {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+
+        .contenedor-vehiculos {
+            display: grid;
+
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+
+        .tarjeta-carro {
+            background-color: white;
+            border: 2px solid #000; 
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s;
+        }
+
+        .tarjeta-carro:hover {
+            transform: scale(1.03);
+        }
+
+        .espacio-imagen {
+            height: 200px;
+            background-color: #eee;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 3px solid #A4C3E0;
+            font-weight: bold;
+            color: #666;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .espacio-imagen img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .nombre-carro {
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1em;
+            text-transform: uppercase;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="vehiculos.html">Vehículos</a>
+        <a href="quienessomos.html">Quiénes Somos</a>
+        <a href="contactanos.html">Contáctanos</a>
+    </nav>
+
+    <div class="titulo-pagina">
+        <h1>Nuestros Vehículos 2026</h1>
+        <p>Explora nuestra colección exclusiva de rústicos</p>
+    </div>
+
+    <main class="contenedor-vehiculos">
+        
+
+        
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/ToyotaLandCruiser.jpg">
+            </div>
+            <div class="nombre-carro">Toyota Land Cruiser</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/SuzukiJimny.jpg">
+            </div>
+            <div class="nombre-carro">Suzuki Jimny</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/JeepCherokee.jpg">
+            </div>
+            <div class="nombre-carro">Jeep Cherokee</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/HummerH1.jpg">
+            </div>
+            <div class="nombre-carro">HummerH1</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/MercedesBenzClaseG.jpg">
+            </div>
+            <div class="nombre-carro">Mercedes-Benz Clase G</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/JeepWillys.jpg">
+            </div>
+            <div class="nombre-carro">Jeep Willys</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/LadaNiva.jpg">
+            </div>
+            <div class="nombre-carro">Lada Niva</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/FordRaptor.jpg">
+            </div>
+            <div class="nombre-carro">Ford Raptor</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/Troller TX4.jpeg">
+            </div>
+            <div class="nombre-carro">Troller TX4</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/NissanPatrol.jpg">
+            </div>
+            <div class="nombre-carro">Nissan Patrol</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/LandRoverDefender.jpg">
+            </div>
+            <div class="nombre-carro">Land Rover Defender</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/BMWX5.jpg">
+            </div>
+            <div class="nombre-carro">BMW X5</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/VolkswagenTouareg.jpg">
+            </div>
+            <div class="nombre-carro">Volkswagen Touareg</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/MHero I.jpg">
+            </div>
+            <div class="nombre-carro">MHero I</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/JeepWrangler.jpg">
+            </div>
+            <div class="nombre-carro">Jeep Wrangler</div>
+        </article>
+
+        <article class="tarjeta-carro">
+            <div class="espacio-imagen">
+                <img src="imagenes/MercedesGLE.jpg">
+            </div>
+            <div class="nombre-carro">Mercedes GLE</div>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Autos Rústicos. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
